@@ -4,11 +4,11 @@ Update this file after every meaningful implementation change.
 
 ## Current Phase
 
-- Complete
+- Editor Base Components
 
 ## Current Goal
 
-- Design system implemented and verified.
+- Implement editor navbar and project sidebar base components.
 
 ## Completed
 
@@ -18,6 +18,16 @@ Update this file after every meaningful implementation change.
 - Added `lucide-react` as the configured shadcn icon library.
 - Added architecture context that documents the current application boundaries,
   rendering rules, and UI invariants.
+- Created `components/editor/editor-navbar.tsx` with fixed-height top navbar, sidebar toggle,
+  and left/center/right sections with dark styling.
+- Created `components/editor/project-sidebar.tsx` with slide-in sidebar, Tabs component
+  for "My Projects" and "Shared" tabs, empty placeholder states, and "New Project" button.
+- Created `components/editor/dialog-pattern.ts` with reusable dialog component pattern
+  using color tokens from globals.css.
+- Created `components/editor/editor-layout.tsx` to integrate navbar and sidebar into main layout.
+- Integrated EditorLayout into `app/page.tsx` - navbar and sidebar are now live at http://localhost:3000.
+- All components compile without TypeScript errors or lint issues.
+- Sidebar toggle functionality verified - opens/closes with smooth animations.
 
 ## In Progress
 
